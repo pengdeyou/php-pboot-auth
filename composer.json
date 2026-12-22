@@ -1,0 +1,45 @@
+{
+    "name": "phpboot/auth",
+    "description": "phpboot-auth —— 认证授权统一抽象：令牌前缀、HS256 签名、权限判定、客户端认证（零依赖，对齐家族 AUTH-BEHAVIOR 规范 A01~A20）",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "auth",
+        "jwt",
+        "hs256",
+        "authorization",
+        "zero-dependency"
+    ],
+    "homepage": "https://github.com/pengdeyou/php-pboot-auth",
+    "authors": [
+        {
+            "name": "Dayu",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "PbootAuth\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PbootAuth\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
