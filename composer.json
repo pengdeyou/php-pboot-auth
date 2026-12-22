@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/auth",
+    "name": "pengdeyou/phpboot-auth",
     "description": "phpboot-auth —— 认证授权统一抽象：令牌前缀、HS256 签名、权限判定、客户端认证（零依赖，对齐家族 AUTH-BEHAVIOR 规范 A01~A20）",
     "type": "library",
     "license": "MIT",
